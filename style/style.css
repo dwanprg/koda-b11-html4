@@ -11,8 +11,8 @@ body {
 
 .container {
   position: relative;
-  width: 860px;
-  height: 530px;
+  width: 862px;
+  height: 532px;
   border: 1px solid black;
   margin: 0 auto;
 }
@@ -26,9 +26,13 @@ body {
 }
 
 .box span {
-  position: relative;
-  top: 50%;
-  display: inline-block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  margin: auto;
 }
 
 .box:nth-child(1) {
